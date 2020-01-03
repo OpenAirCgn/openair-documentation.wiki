@@ -30,6 +30,7 @@ The format of the CSV is as follows:
     ...
  
 | Field | Description | 
+|-|-|
 | server_time | Time the package was received by the server (unix timestamp, seconds since 1970-01-01) | 
 | timestamp | OpenAir timestamp of sensor reading on the device, seconds since device boot | 
 | device_id | String identifying the OpenAir device | 
